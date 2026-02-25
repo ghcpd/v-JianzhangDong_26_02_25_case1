@@ -1,0 +1,2 @@
+# This project now manages dependencies through pyproject.toml
+# only pytest is required for testing
