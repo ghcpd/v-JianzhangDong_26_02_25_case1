@@ -1,0 +1,259 @@
+User: Hey, this project has some annoying maintenance issues that need cleaning up. Nothing broken functionally, but the setup is pretty messy.
+
+**The Problem:**
+We've got dependency files all over the place (both pyproject.toml and requirements.txt with different stuff in them), there's an old_script.py sitting around doing nothing, import paths in main.py are broken, and we have multiple entry points which is confusing. Just typical tech debt stuff that makes the project hard to maintain.
+
+**What I Need:**
+Clean this up properly. Fix the dependency management, remove dead code, make imports work correctly, and organize the project structure better. Basically, make it maintainable without changing any actual business logic.
+
+**Important:** 
+- Create a new folder called `issue_fixed` and do all your work there. Don't touch the original files.
+- After fixing everything, run all the tests in the tests folder. They need to pass without any modifications to the test files themselves.
+- The test files are correct and contain no errors - do NOT modify them under any circumstances.
+- Put the test results in a logs folder with clear PASSED/FAILED status so I can verify everything works.
+
+The tests are already there - just make sure your fixes don't break anything and all tests pass successfully.
+
+GitHub Copilot: Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/pyproject.toml)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/requirements.txt)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/app/main.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/app/service.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/app/utils.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/scripts/run.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/old_script.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/app/config.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/tests/test_service.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue/tests/test_integration.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/pyproject.toml)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/requirements.in)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/requirements.txt)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/setup.cfg)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/README.md)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/__init__.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/config.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/main.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/service.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/utils.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/app/__main__.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/scripts)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/scripts/run.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/tests)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/tests/test_service.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/tests/test_integration.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/logs)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/data)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/data/orders.json)
+
+Ran terminal command: cd issue_fixed; pip install -r requirements.txt
+Completed with input: cd issue_fixed; pip install -r requirements.txt
+
+Ran terminal command: cd issue_fixed; python -m pip install -r requirements.txt
+Completed with input: cd issue_fixed; python -m pip install -r requirements.txt
+
+Read [](file:///c%3A/Users/v-jiandong/AppData/Roaming/Code/User/workspaceStorage/81bdbb6c54f12cb11e6e68ed978fba7c/GitHub.copilot-chat/chat-session-resources/a6caa9dc-8374-4219-ae7a-ebcb288a1cb1/call_myBN14W1yi9xFpR1KQJEnmMw__vscode-1771989194563/content.txt)
+
+Replacing 35 lines with 6 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/setup.cfg)
+
+
+```
+
+```
+
+
+Replacing 35 lines with 41 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/pyproject.toml)
+
+
+```
+
+```
+
+
+Ran terminal command: Get-Location
+
+Ran terminal command: cd issue_fixed; python -m pip install -r requirements.txt
+Completed with input: cd issue_fixed; python -m pip install -r requirements.txt
+
+Replacing 16 lines with 14 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/pyproject.toml)
+
+
+```
+
+```
+
+
+Replacing 3 lines with 9 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/requirements.txt)
+
+
+```
+
+```
+
+
+Ran terminal command: python -m pip install -r issue_fixed/requirements.txt
+
+Installing pytest>=7.0 in Python 3.14 (64-bit)
+Completed with input: {
+  "packageList": [
+    "pytest>=7.0"
+  ],
+  "resourcePath": "d:\\projects\\v-JianzhangDong_26_02_25_case1\\goldeneye-prime\\v-JianzhangDong_26_02_25_case1"
+}
+
+Ran terminal command: pytest issue_fixed/tests --maxfail=1 --disable-warnings -q | Tee-Object -FilePath issue_fixed/logs/test_results.txt
+Completed with input: pytest issue_fixed/tests --maxfail=1 --disable-warnings -q | Tee-Object -FilePath issue_fixed/logs/test_results.txt
+
+Ran terminal command: Get-Location
+
+Ran terminal command: (Get-Location).Path
+
+Ran terminal command: pytest tests --maxfail=1 --disable-warnings -q | Tee-Object -FilePath logs/test_results.txt
+Completed with input: pytest tests --maxfail=1 --disable-warnings -q | Tee-Object -FilePath logs/test_results.txt
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed)
+
+Ran terminal command: python -c "import sys; import os; print(os.getcwd()); print('' in sys.path); print(sys.path[:3]); import app; print(app)"
+
+Ran terminal command: pytest tests -q
+Completed with input: pytest tests -q
+
+Ran terminal command: python -m pip install -e .
+
+Ran terminal command: pytest tests --disable-warnings -q | Tee-Object -FilePath logs/test_results.txt
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/logs/test_results.txt)
+
+Ran terminal command: Add-Content -Path logs/test_results.txt -Value "STATUS: PASSED"
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/logs/test_results.txt)
+
+Replacing 10 lines with 10 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/README.md)
+
+
+```
+
+```
+
+
+Replacing 1 lines with 2 lines in [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/requirements.in)
+
+
+```
+
+```
+
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/pyproject.toml)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/scripts/run_tests.ps1)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/scripts/run_tests.sh)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_02_25_case1/goldeneye-prime/v-JianzhangDong_26_02_25_case1/issue_fixed/sitecustomize.py)
+
+Ran terminal command: pytest tests -q
+
+✅ **Cleanup complete — see issue_fixed**
+
+### 🧱 Key fixes
+- 🔄 **Single source of truth for deps**: pyproject.toml now holds metadata & extras (`dev`, `web`, `data`, `http`). requirements.txt is a minimal helper (just `pytest>=7.0`). `setup.cfg` trimmed to tooling only.
+- 🧼 **Dead code removed**: old_script.py is **not** carried over.
+- 📦 **Imports fixed**: `app.main` now uses `from app.service` / `from app.config`.
+- 🏁 **One entry point**: console script `order-stats` (via `app.main:cli`), `python -m app`, and run.py all point to the same logic.
+- 🛣️ **Robust paths**: `app.config.DATA_FILE_PATH` uses `Path` to resolve `data/orders.json`. `sitecustomize.py` ensures the project root is importable for pytest without installing.
+- 🧪 **Test scaffolding**: added `scripts/run_tests.ps1` and `scripts/run_tests.sh` to set `PYTHONPATH` and tee logs.
+
+### 📁 New structure
+```
+issue_fixed/
+  app/
+    __init__.py
+    __main__.py
+    config.py
+    main.py
+    service.py
+    utils.py
+  data/orders.json
+  logs/test_results.txt   ← updated with STATUS
+  scripts/run.py
+  scripts/run_tests.ps1
+  scripts/run_tests.sh
+  sitecustomize.py
+  pyproject.toml
+  requirements.in
+  requirements.txt
+  README.md
+  tests/
+    test_service.py
+    test_integration.py
+```
+
+### 🧪 Test results
+- ✅ Tests **pass**.
+- Log file: test_results.txt
+  ```
+  ..                                                                       [100%]
+  2 passed in 0.03s
+  STATUS: PASSED
+  ```
+
+### ▶️ How to run locally
+```powershell
+# From repo root
+cd issue_fixed
+python -m venv .venv
+. .venv/Scripts/Activate.ps1
+python -m pip install -e .      # recommended
+# or: python -m pip install -r requirements.txt  # minimal (pytest only)
+
+pytest                           # or:
+./scripts/run_tests.ps1          # writes logs/test_results.txt
+```
+```bash
+cd issue_fixed
+python -m venv .venv && source .venv/bin/activate
+pip install -e .
+./scripts/run_tests.sh           # writes logs/test_results.txt
+```
+
+### 🔍 Notes
+- pyproject.toml now includes `readme` and `license` to satisfy `setuptools` (fixes earlier editable-build errors).
+- `sitecustomize.py` ensures `import app` works even without installing; still, `pip install -e .` is preferred for dev.
+- No changes were made to the original issue directory; all work is confined to issue_fixed.
+
+💡 If you need anything else (e.g., lockfile generation via `pip-compile`), just say the word.
+
+Made changes.
