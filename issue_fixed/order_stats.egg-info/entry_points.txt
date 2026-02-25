@@ -1,0 +1,2 @@
+[console_scripts]
+order-stats = app.main:cli

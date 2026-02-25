@@ -1,0 +1,9 @@
+# Quick install dependencies for running tests locally.
+# Canonical metadata lives in `pyproject.toml` (PEP 621).
+pytest>=7.0
+# Optional extras (uncomment if needed):
+# flask>=2.0
+# pandas>=1.5
+# numpy>=1.24
+# requests>=2.31
+

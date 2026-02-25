@@ -1,0 +1,66 @@
+Metadata-Version: 2.4
+Name: order-stats
+Version: 0.1.0
+Summary: Simple order revenue calculator
+Author: Your Name
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Provides-Extra: web
+Requires-Dist: flask>=2.0; extra == "web"
+Provides-Extra: data
+Requires-Dist: pandas>=1.5; extra == "data"
+Requires-Dist: numpy>=1.24; extra == "data"
+Provides-Extra: http
+Requires-Dist: requests>=2.31; extra == "http"
+
+# order-stats (cleaned)
+
+## 🧹 What changed
+- Unified dependency management via `pyproject.toml`; `requirements.txt` now simply points to `-e .[dev]` to avoid drift.
+- Removed dead `old_script.py`; added a single canonical entry point (`order-stats` console script and `python -m app`).
+- Fixed import paths to use package-qualified imports (`app.service`, `app.config`).
+- Added robust `config.DATA_FILE_PATH` resolution using `pathlib` to make relative paths reliable.
+- Added `logs/` directory for test run outputs.
+
+## 🚀 Quick start
+```bash
+# from this folder
+python -m venv .venv
+. .venv/Scripts/activate  # Windows PowerShell: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# run CLI
+order-stats  # or: python -m app
+
+# run tests (pytest)
+pytest
+```
+
+## 🔧 Project layout
+```
+issue_fixed/
+  app/
+    __init__.py
+    __main__.py
+    config.py
+    main.py
+    service.py
+    utils.py
+  scripts/
+    run.py
+  tests/
+    test_service.py
+    test_integration.py
+  logs/
+    test_results.txt   # produced by `pytest | tee logs/test_results.txt`
+```
+
+## ✅ Dependency strategy
+- Runtime dependencies live in `pyproject.toml` `[project.dependencies]`.
+- Optional extras live in `[project.optional-dependencies]` and are mirrored in `setup.cfg`.
+- `requirements.txt` intentionally references `-e .[dev]` to keep a single source of truth.
+
+> ℹ️ If you prefer pinned lockfiles, generate them with `pip-compile requirements.in --output-file=requirements.txt`.
