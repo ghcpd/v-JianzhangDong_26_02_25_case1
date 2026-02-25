@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "order-stats"
+version = "0.1.0"
+
+# runtime dependencies (only what's actually required)
+dependencies = [
+    "pytest"  # needed for running tests
+]
+
+[tool.flake8]
+max-line-length = 120
