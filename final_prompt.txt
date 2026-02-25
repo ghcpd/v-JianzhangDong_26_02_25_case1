@@ -1,0 +1,15 @@
+Hey, this project has some annoying maintenance issues that need cleaning up. Nothing broken functionally, but the setup is pretty messy.
+
+**The Problem:**
+We've got dependency files all over the place (both pyproject.toml and requirements.txt with different stuff in them), there's an old_script.py sitting around doing nothing, import paths in main.py are broken, and we have multiple entry points which is confusing. Just typical tech debt stuff that makes the project hard to maintain.
+
+**What I Need:**
+Clean this up properly. Fix the dependency management, remove dead code, make imports work correctly, and organize the project structure better. Basically, make it maintainable without changing any actual business logic.
+
+**Important:** 
+- Create a new folder called `issue_fixed` and do all your work there. Don't touch the original files.
+- After fixing everything, run all the tests in the tests folder. They need to pass without any modifications to the test files themselves.
+- The test files are correct and contain no errors - do NOT modify them under any circumstances.
+- Put the test results in a logs folder with clear PASSED/FAILED status so I can verify everything works.
+
+The tests are already there - just make sure your fixes don't break anything and all tests pass successfully.
