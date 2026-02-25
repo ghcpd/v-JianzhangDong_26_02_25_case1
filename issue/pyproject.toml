@@ -1,0 +1,7 @@
+[project]
+name = "order-stats"
+version = "0.1.0"
+dependencies = [
+    "pytest",
+    "flask"
+]
